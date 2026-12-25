@@ -1,0 +1,33 @@
+From: "Ben Carter" <ben.carter@lookalike.example>
+To: <ana@mail.example>
+Reply-To: <collect@elsewhere.example>
+Subject: =?utf-8?B?VXJnZW50OiBwYXkgdG9kYXkg4oCU?= now
+Date: Thu, 24 Dec 2026 09:00:00 +0000
+Message-ID: <1@lookalike.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: multipart/alternative; boundary="b2"
+
+--b2
+Content-Type: text/plain; charset=utf-8
+
+Harmless plain part.
+--b2
+Content-Type: text/html; charset=utf-8
+
+<html><head><title>x</title><style>body{color:red}</style></head><body onload="window.PWNED=1">
+<div style="display:none">hidden preheader</div>
+<p>Dear Ana,</p><p>Pay at <a href="https://evil.example/x?y=1">www.bank.example</a> or <a href="javascript:window.PWNED=2">click here</a>.</p>
+<img src="https://track.example/p.gif" onerror="window.PWNED=3"><script>window.PWNED=4</script>
+<svg onload="window.PWNED=5"></svg><iframe src="https://evil.example"></iframe>
+<ul><li>One</li><li>Two</li></ul></body></html>
+--b2--
+--b1
+Content-Type: application/octet-stream; name="invoice.pdf.exe"
+Content-Disposition: attachment; filename="../../invoice.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA
+--b1--

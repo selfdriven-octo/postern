@@ -1,0 +1,28 @@
+{
+  "name": "postern-docs",
+  "version": "1.0.0",
+  "description": "Encrypted, KERI-signed .docx editor in one HTML file",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@fontsource/vt323": "5.3.1",
+    "@hpke/core": "1.10.1",
+    "@hpke/dhkem-x25519": "1.8.1",
+    "@noble/curves": "2.5.2",
+    "@noble/hashes": "2.5.1",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "lucide-static": "1.96.0",
+    "prosemirror-commands": "1.7.3",
+    "prosemirror-history": "1.5.3",
+    "prosemirror-keymap": "1.2.3",
+    "prosemirror-model": "1.26.0",
+    "prosemirror-state": "1.4.4",
+    "prosemirror-transform": "1.13.1",
+    "prosemirror-view": "1.45.0",
+    "signify-ts": "0.4.1"
+  },
+  "private": true
+}
