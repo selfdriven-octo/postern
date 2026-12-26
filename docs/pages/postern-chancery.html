@@ -1,0 +1,267 @@
+---
+layout: null
+permalink: "/chancery/"
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postern Chancery</title>
+<!-- No scripts on this page, on purpose: /docs, /markdown, /sheets and /mail keep their vaults on this same origin. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%23020a04%22/%3E%3Cpath d=%22M11 27V8h10v19z%22 fill=%22%2333ff33%22/%3E%3Crect x=%228%22 y=%2227%22 width=%2216%22 height=%222%22 fill=%22%231c4028%22/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABGElEQVR4nOyXvU4CQRSFz5nZIOIDmFBoY6GVsTEmxlZbXsDCxs738BGMrS+gnVpTEBqgp4EQAj1kKVguFzYkUPAXYCeQ+ZrdzExyvzmZ4t4A06TtM4mc/t2RzGKLiEhTPwURfKMXfU3WGRfGOY39JPiIBBDIvwyiV/RQGwvwOMjrze+RIJpEXsL+g9XYX4zhGxJGL3wmlnXLlHnX6C/gAiJNZmxLBU7hAH0LbZpMIHBIAMesJXDTvV7pXOmkglXZrwS8gBfwAl7AC3gBL3CQAmbUGMIR46ZUu+Jf7Yqf5h3K3m7WsTeLVSwQ+NME8AFHjGrHo9mSFHZSXORHwigXD6cpXNLask7ER0gALd4RRFcI0eDMjoPxfAgAAP//829T5gAAAAZJREFUAwD2w1LN696L1wAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACE0lEQVR4nOzZq04EMQBA0WH2IfYTECgMBM3/azQBg0IQvoHdLGBIEFwxrkPO8ZM009s2abfzYTvBX5RBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkNYax+5qd/d8O63B483T8fU4rZCdgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgzRKHPN+2Ujmzeb0fp7W4Huo8/5z0Sfnj9M0gIv5MEQfl/fXEz/eHl6mAThWSOIgiYMkDpI4SOIgiYMkDpI4SOIgjXJ9vvRt5X8b5G1llCkZ5Hfwm/VKEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHKQvAAAA///aScMrAAAABklEQVQDAHfuGOjPPPzyAAAAAElFTkSuQmCC">
+<meta name="theme-color" content="#020a04">
+<meta name="description" content="Postern Chancery: Docs, Markdown, Sheets and Mail, sealed on your own device for the people you have enrolled. And what the word chancery means.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=JetBrains+Mono:wght@400;500;700;800&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* P1 green phosphor, one hue, hierarchy by brightness. Same tokens as / and /mesh/. */
+  :root{
+    color-scheme:dark;
+    --bg:#020a04; --bg2:#04120a; --bg3:#07180d;
+    --stone:#0a1c10; --stone-hi:#0f2617;
+    --line:#1c4028; --line-2:#122a1a;
+    --ink:#c8ffc8; --muted:#63c46f; --dim:#3d7d48;
+    --brass:#33ff33; --brass-2:#22cc2b; --brass-dim:rgba(51,255,51,.13);
+    --slit:#d6ffd6; --halo:rgba(51,255,51,.50); --bloom:rgba(51,255,51,.22);
+    --scan:rgba(51,255,51,.038);
+    --code:"JetBrains Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box; min-width:0}
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth; background:var(--bg)}
+  /* iOS rule: scanlines are a background layer on body, never a fixed overlay */
+  body{
+    margin:0; color:var(--ink); background-color:var(--bg);
+    background-image:repeating-linear-gradient(0deg, var(--scan) 0 1px, transparent 1px 3px);
+    font-family:"VT323","Courier New",monospace; font-size:clamp(1.34rem,1.24rem + .45vw,1.52rem);
+    line-height:1.45; letter-spacing:.012em; overflow-x:clip;
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  }
+  ::selection{background:var(--brass); color:var(--bg)}
+  :focus-visible{outline:2px solid var(--brass); outline-offset:3px}
+  .wrap{max-width:1140px; margin:0 auto; padding:0 clamp(20px,5vw,56px)}
+  h1,h2,.mark{font-family:var(--code); font-weight:800; letter-spacing:-.045em; line-height:1.08; text-shadow:0 0 14px var(--bloom)}
+  h2{font-size:clamp(1.5rem,1.15rem + 1.5vw,2.3rem); margin:0 0 1.1rem; text-wrap:balance}
+  p{margin:0 0 1rem; max-width:60ch}
+  p a{color:var(--brass); text-underline-offset:3px; text-decoration-color:var(--line)}
+  p a:hover{text-decoration-color:var(--brass)}
+  .soft{color:var(--muted)}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *,*::before,*::after{animation:none!important; transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+  nav{display:flex; align-items:center; justify-content:space-between; gap:.8rem 1rem; flex-wrap:wrap; padding:1rem clamp(20px,5vw,56px);
+    background:var(--bg2); border-bottom:1px solid var(--line-2); position:sticky; top:0; z-index:20}
+  .mark{font-size:.92rem; letter-spacing:.2em; display:flex; align-items:center; gap:.6rem}
+  .mark i{width:10px; height:10px; background:var(--brass); box-shadow:0 0 14px var(--halo)}
+  .mark a{color:inherit; text-decoration:none}
+  .mark span{color:var(--muted); letter-spacing:.04em; font-weight:500}
+  .bar{display:flex; align-items:center; gap:1rem; font-family:var(--code); font-size:.8rem}
+  .bar a{color:var(--muted); text-decoration:none; padding:.35rem 0}
+  .bar a:hover{color:var(--brass)}
+  .bar .gh{color:var(--brass); border:1px solid var(--line); padding:.35rem .65rem}
+  .bar .gh:hover{border-color:var(--brass)}
+  @media (max-width:520px){.bar .back{display:none}}
+</style>
+<nav aria-label="Site">
+  <div class="mark"><i></i><a href="/">POSTERN</a><span>/ chancery</span></div>
+  <div class="bar">
+    <a class="back" href="/">&#8592; the door</a>
+    <a class="gh" href="https://github.com/selfdriven-octo/postern" target="_blank" rel="noopener">github &#8599;</a>
+  </div>
+</nav>
+
+<!-- ============ hero: the lattice window ============ -->
+<style>
+  .hero{
+    border-bottom:1px solid var(--line); overflow:hidden;
+    /* the same wall as the home page, seen from the writing room's side */
+    background:
+      radial-gradient(60% 90% at 76% 52%, rgba(51,255,51,.16), transparent 70%),
+      linear-gradient(90deg, var(--bg) 0, rgba(2,10,4,.82) 38%, transparent 70%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='180'%3E%3Crect width='300' height='180' fill='%230a1c10'/%3E%3Cpath d='M0 1H300M0 91H300M60 0V90M210 90V180' stroke='%231c4028' stroke-width='2'/%3E%3C/svg%3E") 50% 0/300px 180px,
+      var(--stone);
+  }
+  .hero .wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,400px); gap:clamp(24px,5vw,72px); align-items:center; padding-top:clamp(28px,4vw,48px); padding-bottom:0}
+  .hero h1{font-size:clamp(2.3rem,1.2rem + 4.6vw,4.6rem); margin:0 0 1.1rem}
+  .hero p{font-size:clamp(1.5rem,1.32rem + .75vw,1.92rem); line-height:1.36; max-width:32ch; margin:0 0 1.6rem}
+  .hero .jump{font-family:var(--code); font-size:.86rem; color:var(--brass); text-underline-offset:5px; text-decoration-color:var(--dim); display:inline-block; padding:.5rem 0}
+  .hero .jump:hover{text-decoration-color:var(--brass)}
+  .hero .txt{padding-bottom:clamp(28px,4vw,48px)}
+  .hero svg{display:block; width:100%; height:auto}
+  .lamp{animation:lamp 5s ease-in-out infinite}
+  @keyframes lamp{0%,100%{opacity:1}38%{opacity:.93}52%{opacity:.98}71%{opacity:.9}}
+  @media (max-width:760px){
+    .hero{background-position:50% 0,0 0,50% 0; background-size:auto,auto,220px 132px}
+    .hero .wrap{grid-template-columns:minmax(0,1fr); gap:.9rem; padding-top:20px}
+    .hero h1{margin-bottom:.8rem} .hero p{margin-bottom:.7rem}
+    .hero .pic{order:-1; max-width:196px}
+    .hero .txt{padding-bottom:.9rem}
+  }
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Postern Chancery</h1>
+      <p>The writing room behind the door. Documents, Markdown, spreadsheets and mail, sealed on your own device for the people you have enrolled.</p>
+      <a class="jump" href="#word">Why &ldquo;chancery&rdquo;?</a>
+    </div>
+    <div class="pic">
+      <svg viewBox="0 0 400 440" role="img" aria-label="A lit window in a stone wall, closed by a lattice. A sealed letter rests on the sill, in the gap beneath the lattice.">
+        <defs>
+          <linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#06200d"/><stop offset=".55" stop-color="#0f4d20"/><stop offset="1" stop-color="#2fd63f"/>
+          </linearGradient>
+          <linearGradient id="spill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#33ff33" stop-opacity=".34"/><stop offset="1" stop-color="#33ff33" stop-opacity="0"/>
+          </linearGradient>
+          <pattern id="lat" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="translate(200 56) rotate(45)">
+            <path d="M0 0H44M0 0V44" stroke="#020a04" stroke-width="13"/>
+            <path d="M0 -4.5H44M-4.5 0V44" stroke="#2a6a38" stroke-width="1.6"/>
+          </pattern>
+        </defs>
+        <!-- stone surround -->
+        <rect x="20" y="22" width="360" height="34" fill="#143320" stroke="#1c4028" stroke-width="2"/>
+        <rect x="34" y="56" width="32" height="304" fill="#0f2617" stroke="#1c4028" stroke-width="2"/>
+        <rect x="334" y="56" width="32" height="304" fill="#0f2617" stroke="#1c4028" stroke-width="2"/>
+        <path d="M34 146H66M34 252H66M334 116H366M334 222H366" stroke="#1c4028" stroke-width="2"/>
+        <!-- the lit room -->
+        <rect class="lamp" x="66" y="56" width="268" height="304" fill="url(#light)"/>
+        <!-- lattice, with the clerk's gap beneath -->
+        <rect x="66" y="56" width="268" height="206" fill="url(#lat)"/>
+        <rect x="66" y="258" width="268" height="12" fill="#020a04"/>
+        <path d="M66 258.8H334" stroke="#2a6a38" stroke-width="1.6"/>
+        <!-- light down the wall -->
+        <path d="M40 388H360L396 440H4Z" fill="url(#spill)" class="lamp"/>
+        <!-- sill -->
+        <rect x="14" y="360" width="372" height="28" fill="#1a4229" stroke="#2a6a38" stroke-width="2"/>
+        <!-- the letter: folded, sealed shut -->
+        <g transform="translate(200 332) rotate(-5)">
+          <path d="M-84 40L-80 48H92L88 40Z" fill="#020a04" opacity=".55"/>
+          <rect x="-86" y="-42" width="172" height="84" fill="#d6ffd6"/>
+          <path d="M-86 -14H86M-86 16H86" stroke="#63c46f" stroke-width="2"/>
+          <path d="M-86 16H86V42H-86Z" fill="#a9e8ad"/>
+          <circle r="25" cy="1" fill="#0b3a18"/>
+          <circle r="19.5" cy="1" fill="none" stroke="#33ff33" stroke-width="1.6"/>
+          <path d="M-5.5 12V-10H5.5V12Z" fill="#33ff33"/><path d="M-10 13.4H10" stroke="#33ff33" stroke-width="2.4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<!-- ============ the four rooms ============ -->
+<style>
+  .rooms{padding:clamp(24px,4vw,56px) 0 clamp(44px,6vw,80px)}
+  .set{border:1px solid var(--line); background:var(--bg2); margin:0 0 1.4rem}
+  .set h2{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.2rem 1.5rem; margin:0; padding:.75rem clamp(16px,2.4vw,26px);
+    font-size:.84rem; font-weight:500; letter-spacing:0; line-height:1.5; color:var(--muted); text-shadow:none; border-bottom:1px solid var(--line)}
+  .room{display:grid; grid-template-columns:minmax(0,15rem) minmax(0,1fr) auto; gap:.3rem clamp(16px,3vw,36px); align-items:center;
+    padding:clamp(18px,2.2vw,26px) clamp(16px,2.4vw,26px); color:var(--ink); text-decoration:none; transition:background .2s}
+  .room + .room{border-top:1px solid var(--line-2)}
+  .room b{font-family:var(--code); font-weight:800; font-size:clamp(1.55rem,1.2rem + 1.3vw,2.2rem); letter-spacing:-.045em; line-height:1.1; color:var(--brass); text-shadow:0 0 14px var(--bloom)}
+  .room span{line-height:1.36; text-wrap:pretty}
+  .room em{font-style:normal; font-family:var(--code); font-size:.84rem; color:var(--muted); text-align:right}
+  .room:hover,.room:focus-visible{background:var(--brass-dim)}
+  .room:hover b{text-shadow:0 0 26px var(--halo)}
+  .room:focus-visible{outline-offset:-3px}
+  .rooms > p{margin:0}
+  @media (max-width:760px){
+    .room{grid-template-columns:minmax(0,1fr) auto}
+    .room span{grid-column:1/-1; order:3}
+  }
+</style>
+<main class="wrap">
+  <section class="rooms" aria-label="The four apps">
+    <div class="set">
+      <h2><span>One vault, one identity</span><span>No network access</span></h2>
+      <a class="room" href="/docs"><b>/docs</b><span>Write and edit Word documents. Macros and outside content are removed when a file opens.</span><em>.docx</em></a>
+      <a class="room" href="/markdown"><b>/markdown</b><span>Write Markdown and plain text with a preview alongside. Lines you don&rsquo;t touch stay exactly as they were.</span><em>.md .txt</em></a>
+      <a class="room" href="/sheets"><b>/sheets</b><span>Work on Excel workbooks with about 250 functions. Macros and data connections are removed when a file opens.</span><em>.xlsx .csv</em></a>
+    </div>
+    <div class="set">
+      <h2><span>Its own vault, on purpose</span><span>Connects to a mailbox</span></h2>
+      <a class="room" href="/mail"><b>/mail</b><span>Send sealed messages, and keep an inbox that holds only mail from proven senders. A mailbox needs a small helper running on your computer.</span><em>email</em></a>
+    </div>
+    <p class="soft">Mail stays apart because each message carries your key log. If they shared an identity, everyone you write to could count the documents you had sealed.</p>
+  </section>
+</main>
+
+<!-- ============ the word ============ -->
+<style>
+  .word{background:var(--bg3); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:clamp(44px,6vw,84px) 0; scroll-margin-top:60px}
+  .word .cols{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(28px,5vw,72px); align-items:start}
+  .word .def{font-size:clamp(1.5rem,1.32rem + .75vw,1.85rem); line-height:1.36; margin-bottom:1.3rem}
+  .word .def small{display:block; font-family:var(--code); font-size:.84rem; line-height:1.6; color:var(--muted); margin-bottom:.35rem}
+  .word i{font-style:normal; color:var(--brass)}
+  .word p:last-child{margin:0}
+  dl{margin:0; border-top:2px solid var(--brass)}
+  dl div{padding:.95rem 0 1rem; border-bottom:1px solid var(--line)}
+  dt{font-family:var(--code); font-weight:700; font-size:.98rem; letter-spacing:-.02em; margin-bottom:.15rem}
+  dd{margin:0; color:var(--muted); line-height:1.38}
+  @media (max-width:760px){.word .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="word" id="word">
+  <div class="wrap">
+    <h2>The word begins with a lattice</h2>
+    <div class="cols">
+      <div>
+        <p class="def"><small>chancery, noun. Say CHAHN-suh-ree.</small>An office where documents are written, sealed and put on record.</p>
+        <p>In Latin, <i>cancelli</i> were the lattice bars that kept the crowd back from a Roman judge. The <i>cancellarius</i> was the man posted at them: a doorkeeper at first, later a clerk. His title became <i>chancellor</i>, and the chancellor&rsquo;s office became the <i>chancery</i>.</p>
+        <p>In medieval England it was the crown&rsquo;s writing office. Its clerks drew up charters and writs, sealed them with the Great Seal, and kept copies on long parchment rolls.</p>
+        <p class="soft">Today you mostly meet the word in law courts and embassies. This one goes back to the older meaning: a doorkeeper, a desk and a seal.</p>
+      </div>
+      <dl>
+        <div><dt>The lattice</dt><dd>You choose who gets through. Each person is enrolled by the fingerprint they read out to you.</dd></div>
+        <div><dt>The seal</dt><dd>Every version you seal is signed by you and encrypted for the people you name.</dd></div>
+        <div><dt>The rolls</dt><dd>Sealed documents, text and workbooks are each recorded in your own signed key log.</dd></div>
+        <div><dt>Letters close</dt><dd>Private letters left the chancery folded and sealed shut. Mail has no way to send a message unsealed.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ limits ============ -->
+<style>
+  .limits{padding:clamp(44px,6vw,80px) 0}
+  .limits .two{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:1rem clamp(28px,5vw,72px)}
+  .limits p{margin:0}
+</style>
+<section class="limits">
+  <div class="wrap">
+    <h2>What a seal does not do</h2>
+    <div class="two">
+    <p>A sealed file still shows who sealed it, who it is for, the time it claims and its rough size. While a vault is unlocked, anything that controls your browser can read it, extensions included.</p>
+    <p class="soft">The apps share Postern&rsquo;s rule that a person enrols each key, but they do not run over the <a href="/">Postern channel</a>. They have had no independent audit.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  footer{border-top:1px solid var(--line-2); padding:2.4rem 0 1.8rem; background:var(--bg2)}
+  .foot{display:flex; flex-wrap:wrap; gap:1rem 2.4rem; align-items:center; justify-content:space-between; color:var(--muted); font-size:1.18rem}
+  .foot div:nth-child(2){font-family:var(--code); font-size:.82rem; line-height:1.7}
+  .foot a{color:var(--muted)} .foot .mark{color:var(--ink)}
+  .sd{margin-top:2rem; padding-top:1.7rem; border-top:1px solid var(--line-2); font-family:"Poppins",system-ui,sans-serif; font-size:1.01rem; color:var(--muted); letter-spacing:0}
+  .sd a{font-weight:500; color:var(--brass); text-decoration-color:var(--brass-2); text-underline-offset:3px}
+  .end{margin-top:1.4rem; font-family:var(--code); font-size:.8rem; color:var(--muted)}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="mark"><i></i>POSTERN</div>
+      <div>postern.network/chancery<br><a href="https://github.com/selfdriven-octo/postern" target="_blank" rel="noopener">github.com/selfdriven-octo/postern</a></div>
+      <div>A quiet transport for known participants.</div>
+    </div>
+    <div class="sd">Supported by the <a href="https://selfdriven.foundation" target="_blank" rel="noopener">selfdriven.foundation</a></div>
+    <div class="end">no trackers · no analytics · no cookies</div>
+  </div>
+</footer>
+</body>
+</html>
