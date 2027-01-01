@@ -1,9 +1,0 @@
-#!/bin/sh
-# postern: the console of this Postern node (postern help). Run it as the operator account.
-#
-# PD_DYLD_MISSING_OK: Node.js binds vm_region_recurse_64, which PureDarwin 2026.12.1's libSystem
-# does not export yet. Its only caller is node::MapStaticCodeToLargePages (--use-largepages, off
-# by default), so PureDarwin's dyld may bind it to a fault address instead of refusing to launch.
-# DYLD_PRINT_TO_FILE keeps dyld's note about that off the console; the daemon's log keeps it.
-PD_DYLD_MISSING_OK=1 DYLD_PRINT_TO_FILE=/dev/null \
-  exec /usr/local/postern/node/bin/node /usr/local/postern/os/postern.js "$@"

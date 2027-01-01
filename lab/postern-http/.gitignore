@@ -1,0 +1,6 @@
+# private keys and local enrolment state — never commit these
+*.key.json
+roster.json
+
+# the HTTP port's key, made again at each start
+*.http-key

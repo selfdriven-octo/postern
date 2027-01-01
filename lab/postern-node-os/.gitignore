@@ -1,6 +1,0 @@
-result
-cache/
-out/
-.postern-node-vm/
-.vm-*/
-*.key.json

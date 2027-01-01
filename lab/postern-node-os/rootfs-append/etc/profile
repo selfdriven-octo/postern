@@ -1,8 +1,0 @@
-
-# Postern node OS: show the node once at an interactive login (sh, and zsh through /etc/zprofile)
-case $- in *i*)
-  if [ -z "${POSTERN_BANNER_SHOWN:-}" ] && [ -x /usr/bin/postern ]; then
-    POSTERN_BANNER_SHOWN=1
-    /usr/bin/postern banner
-  fi ;;
-esac

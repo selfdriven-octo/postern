@@ -1,6 +1,0 @@
-{
-  "port": 51820,
-  "host": "0.0.0.0",
-  "redialSeconds": 60,
-  "operator": "user"
-}
